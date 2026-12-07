@@ -52,8 +52,8 @@ def get_indexes():
         raise HTTPException(status_code=500, detail=str(e))
 
 
-@router.delete("/{name}",status_code=status.HTTP_200_OK)
-def delete_pinecone_index(name: str):
+@router.delete("/{name}", status_code=status.HTTP_200_OK)
+def delete_index(name: str):
 
     try:
         message = delete_pinecone_index(name)
