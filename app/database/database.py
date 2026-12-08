@@ -66,7 +66,7 @@ def save_chunks_to_pinecone(chunks,index_name, namespace="nepal", batch_size=96)
                 "metadata":{
                     "question":c["question"],
                     "answer":c["answer"],
-                    "text":c["text"],
+                    # "text":c["text"],
                 },
             }
             for c, vec in zip(batch, vector)
@@ -77,7 +77,7 @@ def save_chunks_to_pinecone(chunks,index_name, namespace="nepal", batch_size=96)
 
 #search documents
 def search_documents(query, index_name="test", namespace="nepal", top_k=2):
-    index=pc.index(index_name)
+    index=pc.Index(index_name)
     query_vector=embed_texts([query], input_type="query")[0]
     response=index.query(
         vector=query_vector,

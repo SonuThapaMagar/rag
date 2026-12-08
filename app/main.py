@@ -1,14 +1,13 @@
 from fastapi import FastAPI
+
 from app.routes.index_routes import router as index_router
-from app.chunk import create_chunk
+from app.routes.document_routes import router as document_router
 
 app=FastAPI()
 
 app.include_router(index_router)
+app.include_router(document_router)
 
-# chunk = create_chunk("./data.txt")
-# print(chunk)
-# print(chunk[0]["text"])
 
 @app.get("/")
 def root():
@@ -16,3 +15,4 @@ def root():
         "success": True,
         "message": "Pinecone API is running"
     }
+
