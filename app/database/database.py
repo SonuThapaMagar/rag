@@ -29,7 +29,7 @@ def get_index_name():
     indexes=pc.list_indexes()
     if indexes:
         return [index.name for index in indexes]
-
+    
     return None
 
 #delete index
@@ -52,7 +52,7 @@ def embed_texts(texts,input_type="passage"):
     return vectors
 
 #save chunks to pinecone
-def save_chunks_to_pinecone(chunks,index_name, namespace="nepal", batch_size=96):
+def save_chunks_to_pinecone(chunks,index_name, namespace="sonu", batch_size=96):
     index=pc.Index(index_name)
     total=0
     
@@ -66,7 +66,7 @@ def save_chunks_to_pinecone(chunks,index_name, namespace="nepal", batch_size=96)
                 "metadata":{
                     "question":c["question"],
                     "answer":c["answer"],
-                    # "text":c["text"],
+                    "text":c["text"],
                 },
             }
             for c, vec in zip(batch, vector)
@@ -76,7 +76,7 @@ def save_chunks_to_pinecone(chunks,index_name, namespace="nepal", batch_size=96)
     return f"Saved {total} chunks to index '{index_name}(namespace '{namespace}')"
 
 #search documents
-def search_documents(query, index_name="test", namespace="nepal", top_k=2):
+def search_documents(query, index_name, namespace, top_k=2):
     index=pc.Index(index_name)
     query_vector=embed_texts([query], input_type="query")[0]
     response=index.query(

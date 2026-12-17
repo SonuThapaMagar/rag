@@ -11,6 +11,8 @@ from app.database.database import (
 from app.chunk import create_chunk
 from app.schemas.document_schema import SearchRequest
 from app.client import get_general_info
+from app.agents import agent
+from app.agents import run_agent
 
 router = APIRouter(
     prefix="/api/documents",
@@ -22,8 +24,8 @@ router = APIRouter(
 @router.post("/upload")
 async def upload_document(
     file: UploadFile = File(...),
-    index_name: str = Form("test"),
-    namespace: str = Form("nepal")
+    index_name: str = Form("sonu"),
+    namespace: str = Form("sonu")
 ):
 
     temp_path = None
@@ -173,3 +175,72 @@ def ask_question(request: SearchRequest):
 
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
+
+@router.post("/ask-agent")
+def ask_agent(request: SearchRequest):
+
+    try:
+
+        # Unique conversation ID for each chat
+        thread_id = request.thread_id
+
+        # LangGraph configuration
+        config = {
+            "configurable": {
+                "thread_id": thread_id
+            }
+        }
+
+        # Run the LangChain agent
+        response = agent.invoke(
+            {
+                "messages": [
+                    {
+                        "role": "user",
+                        "content": request.query
+                    }
+                ]
+            },
+            config=config
+        )
+
+        # Get the final AI response
+        answer = response["messages"][-1].content
+
+        return {
+            "success": True,
+            "question": request.query,
+            "answer": answer,
+            "thread_id": thread_id
+        }
+
+    except Exception as e:
+
+        raise HTTPException(
+            status_code=500,
+            detail=str(e)
+        )
+
+@router.post("/ask-langgraph")
+def ask_langgraph(request: SearchRequest):
+
+    try:
+
+        answer = run_agent(
+            query=request.query,
+            thread_id=request.thread_id
+        )
+
+        return {
+            "success": True,
+            "question": request.query,
+            "answer": answer,
+            "thread_id": request.thread_id
+        }
+
+    except Exception as e:
+
+        raise HTTPException(
+            status_code=500,
+            detail=str(e)
+        )

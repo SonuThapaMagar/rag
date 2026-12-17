@@ -1,0 +1,599 @@
+## Who is Sonu Thapa Magar?
+### Sonu Thapa Magar is a frontend developer from Nepal with over one year of professional software development experience. He is building his skills in full-stack development and Artificial Intelligence and Machine Learning.
+
+## Where is Sonu from?
+### Sonu is from Nepal.
+
+## What does Sonu currently do?
+### Sonu works as a Frontend Developer at Codeed Incorporated, where he builds and maintains web application interfaces using React, TypeScript, and modern frontend technologies.
+
+## How much professional software development experience does Sonu have?
+### Sonu has over one year of professional software development experience.
+
+## What is Sonu's educational qualification?
+### Sonu completed a Bachelor of Information and Communication Technology (BICT) degree.
+
+## Where did Sonu complete his bachelor's degree?
+### He completed his BICT degree at Virinchi College, Nepal, affiliated with Asia e University, Malaysia.
+
+## When did Sonu graduate?
+### Sonu graduated in August 2026.
+
+## What was Sonu's GPA?
+### Sonu graduated with a GPA of 3.72.
+
+## What is Sonu's academic background?
+### Sonu holds a Bachelor of Information and Communication Technology degree from Virinchi College, affiliated with Asia e University, Malaysia.
+
+## How did Sonu move into AI and machine learning?
+### Sonu began in frontend development, gained exposure to backend and full-stack workflows, and later completed a six-month AI/ML training program covering machine learning, deep learning, computer vision, and modern AI technologies.
+
+## Has Sonu completed AI/ML training?
+### Yes. He completed a six-month AI/ML training program.
+
+## Is Sonu an AI/ML expert?
+### No. Sonu is currently learning and developing practical AI/ML experience through training, coursework, and projects. His skills should not be described as expert-level or professional AI/ML proficiency.
+
+## What are Sonu's current AI/ML interests?
+### His interests include Computer Vision, Generative AI, and Large Language Models. He is also exploring Machine Learning, Deep Learning, Recommendation Systems, and Retrieval-Augmented Generation.
+
+## Has Sonu chosen a research specialization?
+### No. Sonu has not yet selected a specific research specialization and wants to explore different AI/ML areas before deciding.
+
+## What is Sonu's long-term career ambition?
+### Sonu wants to become an engineer who contributes to research, engineering, and innovation by exploring meaningful problems and developing practical solutions with real-world impact.
+
+## Where does Sonu currently work?
+### Sonu works at Codeed Incorporated as a Frontend Developer.
+
+## What is Sonu's job title at Codeed Incorporated?
+### His job title is Frontend Developer.
+
+## When did Sonu join Codeed Incorporated?
+### Sonu's role at Codeed Incorporated began in August 2025 and is listed as Present in his portfolio.
+
+## What are Sonu's responsibilities at Codeed Incorporated?
+### He builds and maintains responsive UI components using React and TypeScript, develops dashboards and forms, integrates REST APIs, manages application state, implements Figma designs, collaborates in Agile/Scrum workflows, and participates in debugging, code reviews, and UI optimization.
+
+## Which frontend technologies does Sonu use professionally?
+### Sonu uses React and TypeScript, along with modern frontend tools and technologies.
+
+## Has Sonu worked with REST API integration?
+### Yes. At Codeed Incorporated, he integrates REST APIs using TanStack Query for data fetching and caching.
+
+## Which state-management tools has Sonu used?
+### Sonu has used Redux Toolkit, TanStack Query, and Zustand. TanStack Query is used for data fetching and caching, while Zustand and Redux Toolkit are state-management tools.
+
+## Has Sonu worked with Figma designs?
+### Yes. He translates Figma designs into production-ready responsive interfaces.
+
+## Has Sonu worked in Agile teams?
+### Yes. He collaborates with team members in Agile/Scrum workflows.
+
+## Did Sonu complete a full-stack internship?
+### Yes. Sonu completed a Full Stack Internship at UBA Solutions from April 2025 to June 2025.
+
+## What did Sonu do at UBA Solutions?
+### He built a web-based font exploration platform, implemented font customization and real-time previews, integrated the Google Fonts API, worked with structured font data, contributed to frontend and backend integration, and participated in testing, debugging, feature development, and deployment support.
+
+## What was the main project during Sonu's UBA Solutions internship?
+### He worked on a web-based font exploration platform with font customization, real-time previews, and Google Fonts API integration.
+
+## Has Sonu worked on both frontend and backend development?
+### Yes. He has professional frontend experience and internship/project experience involving backend integration and full-stack workflows. His current professional role is Frontend Developer.
+
+## Is Sonu's current professional position a full-stack developer role?
+### No. His current role at Codeed Incorporated is Frontend Developer. He has also completed a Full Stack Internship and worked with backend integration in projects.
+
+## What are Sonu's main frontend development skills?
+### React, Next.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, and Shadcn UI.
+
+## Does Sonu know React?
+### Yes. React is one of Sonu's core frontend technologies and is used in his professional work and projects.
+
+## Does Sonu know TypeScript?
+### Yes. Sonu uses TypeScript in frontend development, including his work with React.
+
+## Does Sonu know Next.js?
+### Yes. Next.js is included in his frontend technology skills and has been used in the MedFind project.
+
+## Which JavaScript technologies does Sonu know?
+### Sonu lists JavaScript (ES6+), React, Next.js, and TypeScript among his frontend skills.
+
+## Which CSS technologies does Sonu use?
+### Sonu uses CSS3, Tailwind CSS, and Shadcn UI.
+
+## What tools has Sonu used for state management and data fetching?
+### His listed tools are Redux Toolkit, TanStack Query, and Zustand.
+
+## What backend technologies does Sonu know or use?
+### His listed backend and API technologies include REST APIs, JSON, Python, FastAPI, and Java Spring Boot.
+
+## Does Sonu know Python?
+### Yes. Python is included in his backend and AI/ML technology skills and has been used in several projects.
+
+## Does Sonu have experience with FastAPI?
+### Yes. FastAPI is among his backend technologies and is used in the WatchNext movie recommendation system.
+
+## Does Sonu know Java Spring Boot?
+### Yes. Java Spring Boot is included in his backend skills and was used in the Athletix project.
+
+## Which AI and machine learning tools has Sonu explored?
+### Python, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, PyTorch, OpenCV, Ultralytics YOLO, Hugging Face Transformers, Google Colab, and SQL.
+
+## What is Sonu's AI/ML skill level?
+### Sonu is currently learning and developing practical experience through coursework and projects. The listed tools should not be interpreted as expert-level proficiency.
+
+## Does Sonu have computer vision experience?
+### Yes. He has practical project experience with computer vision, including an ASL hand-detection and sign-classification project using YOLO and CNN-based classification.
+
+## Has Sonu worked with deep learning?
+### Yes. Through coursework and projects, Sonu has explored deep learning and used PyTorch for model development and evaluation.
+
+## Has Sonu used Hugging Face Transformers?
+### Yes. Hugging Face Transformers is included among the AI/ML tools he has explored.
+
+## Has Sonu worked with recommendation systems?
+### Yes. He developed WatchNext, a movie recommendation application using TF-IDF and cosine similarity.
+
+## Has Sonu worked with Retrieval-Augmented Generation (RAG)?
+### RAG is one of Sonu's current learning interests. The supplied portfolio does not describe a completed RAG project.
+
+## Which developer tools does Sonu use?
+### Sonu lists Git, GitHub, Docker, Jira, Visual Studio Code, and Google Colab.
+
+## What software development concepts does Sonu understand or use?
+### His listed concepts include responsive web design, component-based architecture, API integration, UI development, object-oriented programming, data preprocessing, feature engineering, Agile/Scrum, and cross-browser compatibility.
+
+## What projects are included in Sonu's portfolio?
+### His main projects are WatchNext Movie Recommendation System, ASL Hand Detection and Sign Classification, Feature Engineering and Machine Learning Pipeline, and Library Management System. He has also contributed to Omnidesk, Veritas HR, MedFind, Athletix, and CodeedLabs.
+
+## What is WatchNext?
+### WatchNext is a full-stack movie recommendation application designed to help users discover movies through content-based filtering.
+
+## What technologies are used in WatchNext?
+### WatchNext uses React, TypeScript, and Vite on the frontend; Python and FastAPI on the backend; PostgreSQL for the database; SQLAlchemy and Alembic for ORM and migrations; and TF-IDF with cosine similarity for recommendations. It is deployed on Vercel.
+
+## How does the WatchNext recommendation engine work?
+### The recommendation engine uses TF-IDF to represent movie features and cosine similarity to identify movies with similar characteristics.
+
+## Which recommendation technique does WatchNext use?
+### WatchNext uses content-based filtering with TF-IDF feature representation and cosine similarity.
+
+## What is the live demo of WatchNext?
+### The live demo is https://movie-recommendation-system-topaz.vercel.app/.
+
+## Are all WatchNext features working?
+### No. The deployed application's features work except for the Explore feature, which is currently not working.
+
+## Is WatchNext a full-stack project?
+### Yes. It includes a React and TypeScript frontend, a FastAPI backend, and a PostgreSQL database.
+
+## What is the ASL Hand Detection and Sign Classification project?
+### It is a computer-vision project that recognizes American Sign Language digits from 0–9 and lowercase letters from a–z using a two-stage hand-detection and sign-classification pipeline.
+
+## What does the YOLO model do in Sonu's ASL project?
+### YOLO detects and locates a hand in an image by producing a bounding box. The detected hand is cropped and passed to a separate CNN-based classifier.
+
+## What does the CNN classifier do in the ASL project?
+### The CNN classifier receives the cropped hand image and predicts the corresponding ASL digit or letter.
+
+## What is the architecture of the ASL project?
+### It is a two-stage pipeline. First, YOLO detects the hand and produces a bounding box. Then the hand is cropped, preprocessed, and passed to a CNN-based classifier to recognize the sign.
+
+## How many classes can the ASL classifier recognize?
+### The classifier recognizes 36 classes: digits 0–9 and lowercase letters a–z.
+
+## How many classification images were used in the ASL project?
+### The classification dataset contained 2,515 images.
+
+## How was the ASL classification dataset split?
+### It used an 80/20 stratified training and validation split, with 2,012 training images and 503 validation images.
+
+## Did the ASL project use a separate dataset for YOLO?
+### Yes. The YOLO hand detector used a separate annotated hand-detection dataset.
+
+## Which classification models did Sonu compare in the ASL project?
+### Sonu compared VGG16, ResNet18, AlexNet, and a custom CNN.
+
+## Which model achieved the highest reported validation accuracy in the ASL comparison?
+### ResNet18 achieved the highest reported validation accuracy at 96.82%.
+
+## What were the ASL model comparison results?
+### VGG16 achieved 90.26% validation accuracy, 0.3162 validation loss, and 351.40 seconds training time. ResNet18 achieved 96.82%, 0.0874, and 68.26 seconds. AlexNet achieved 92.05%, 0.2705, and 865.84 seconds. The custom CNN achieved 89.86%, 0.2806, and 398.51 seconds.
+
+## How accurate was ResNet18 in the ASL project?
+### ResNet18 achieved 96.82% validation accuracy with a validation loss of 0.0874 and a training time of 68.26 seconds.
+
+## How many trainable parameters does the custom CNN have?
+### The custom CNN has 135,524 trainable parameters.
+
+## What is the architecture of Sonu's custom CNN?
+### It has three convolutional blocks with 32, 64, and 128 filters, ReLU activation, max pooling, adaptive average pooling, a fully connected layer with 256 neurons, dropout of 0.3, and 36 output classes.
+
+## What were the custom CNN's training and validation accuracies?
+### Its reported training accuracy was 85.83%, and its single-split validation accuracy was 89.86%.
+
+## What were the YOLO hand-detection results?
+### The YOLO detector achieved precision of 0.959, recall of 0.962, mAP@50 of 0.972, and mAP@50–95 of 0.679.
+
+## What happened in the ASL end-to-end demonstration?
+### An input image was processed by detecting and cropping the hand, and the classifier predicted the sign "j" with 98.55% confidence.
+
+## Did the ASL custom CNN perform consistently in cross-validation?
+### No. Five-fold stratified cross-validation of the custom CNN produced an average accuracy of 28.23%, considerably lower than its 89.86% single-split validation accuracy.
+
+## What limitation should be disclosed about the ASL project?
+### The custom CNN's five-fold stratified cross-validation accuracy was 28.23%, much lower than its single-split validation accuracy of 89.86%. The evaluation setup needs further debugging, particularly class-label mapping, preprocessing, and training data. This limitation should not be hidden.
+
+## Should the ASL project's cross-validation limitation be mentioned?
+### Yes. The five-fold cross-validation result of 28.23% is an important evaluation limitation and should be disclosed when discussing the project.
+
+## Which technologies were used in the ASL project?
+### Python, PyTorch, torchvision, OpenCV, Pillow, Ultralytics YOLO, scikit-learn, and Google Colab.
+
+## What is the Feature Engineering and Machine Learning Pipeline project?
+### It is a machine learning regression project that prepares a housing dataset for predicting house sale prices using exploratory data analysis, feature engineering, preprocessing, and a scikit-learn pipeline.
+
+## What dataset was used in the housing machine learning project?
+### The dataset contained 1,460 records and 81 columns. The target variable was SalePrice.
+
+## What does SalePrice represent in the housing project?
+### SalePrice is the target variable and represents the sale price of a house.
+
+## Which features did Sonu engineer in the housing project?
+### He created TotalSF, TotalBathrooms, TotalPorchSF, HouseAge, RemodelAge, GarageAge, and TotalSFPerRoom.
+
+## What does TotalSF represent?
+### TotalSF combines basement, first-floor, and second-floor area.
+
+## What does TotalBathrooms represent?
+### TotalBathrooms combines full and half bathrooms.
+
+## What does TotalPorchSF represent?
+### TotalPorchSF combines porch and deck areas.
+
+## How were missing numerical values handled in the housing pipeline?
+### Numerical missing values were handled using median imputation.
+
+## How were numerical features scaled?
+### Numerical features were scaled using StandardScaler.
+
+## How were missing categorical values handled?
+### Categorical missing values were handled using most-frequent imputation.
+
+## How were categorical features encoded?
+### Categorical features were encoded using OneHotEncoder.
+
+## Which scikit-learn components were used in the housing pipeline?
+### The project used ColumnTransformer to apply different preprocessing steps to numerical and categorical columns, and a scikit-learn Pipeline to connect preprocessing with Linear Regression.
+
+## Why did the housing project use a pipeline?
+### The pipeline helps apply consistent preprocessing to training and testing data and reduces the risk of data leakage.
+
+## What were the final R² and RMSE scores of the housing project?
+### The supplied project report does not provide final evaluation metrics such as R² or RMSE. No model accuracy or evaluation score should be claimed.
+
+## Which technologies were used in the housing project?
+### Python, Pandas, NumPy, Matplotlib, Seaborn, and scikit-learn.
+
+## What is Sonu's Library Management System?
+### It is a Python console application developed using object-oriented programming. It manages books, members, borrowing, returns, searches, and borrowing records.
+
+## What can users do in the Library Management System?
+### A librarian can add books, register students and faculty, issue and return books, search by title or author, view books and members, track book copies, and apply different borrowing limits.
+
+## Which programming concepts were used in the Library Management System?
+### The project uses object-oriented programming, inheritance, custom exceptions, and CSV file handling.
+
+## Which classes are included in the Library Management System?
+### The main classes are Book, Member, Student, Faculty, and Library.
+
+## How many books can a student borrow?
+### A student can borrow up to three books.
+
+## How many books can a faculty member borrow?
+### A faculty member can borrow up to five books.
+
+## How does the Library Management System save data?
+### It uses CSV files to persist books, members, and borrowing records after the application closes.
+
+## How many test cases passed for the Library Management System?
+### The project was tested with 13 test cases, and all 13 passed.
+
+## Is the Library Management System an AI/ML project?
+### No. It is a software engineering and Python programming project based on object-oriented programming, rather than a machine learning model project.
+
+## What is Omnidesk?
+### Omnidesk is a real-time messaging interface built with React, WebSockets, REST APIs, and Tailwind CSS. It supports live chat, instant updates, authentication, and messaging workflows.
+
+## Which technologies were used in Omnidesk?
+### React, WebSockets, REST APIs, and Tailwind CSS.
+
+## What is Veritas HR?
+### Veritas HR is a recruitment platform built with React, TypeScript, Tailwind CSS, and Shadcn UI. It includes candidate-facing job listings, application workflows, form validation, and responsive UI components.
+
+## What is MedFind?
+### MedFind is a healthcare discovery platform built with Next.js, React, Tailwind CSS, and Vercel. It includes dynamic routing, search, filtering, and responsive layouts.
+
+## What is Athletix?
+### Athletix is a sports booking system built using Java Spring Boot, WebSockets, eSewa integration, and Tailwind CSS. It supports reservation workflows, payment integration, and real-time booking updates.
+
+## What is CodeedLabs?
+### CodeedLabs is a course catalog and course detail interface built with React, TypeScript, and Tailwind CSS, featuring reusable components and responsive layouts.
+
+## Which project uses WebSockets?
+### Omnidesk uses WebSockets for real-time messaging. Athletix also uses WebSockets for real-time booking updates.
+
+## Which project includes payment integration?
+### Athletix includes eSewa integration for payment-related booking workflows.
+
+## Which project uses the Google Fonts API?
+### Sonu worked with the Google Fonts API during his Full Stack Internship at UBA Solutions on a web-based font exploration platform.
+
+## What kind of engineer does Sonu want to become?
+### Sonu wants to become an engineer with strong full-stack and AI/ML capabilities.
+
+## Why is Sonu learning AI and machine learning?
+### He wants to explore machine learning and deep learning, build practical AI applications, understand research problems, and develop useful solutions with real-world impact.
+
+## Is Sonu focused only on frontend development?
+### No. He began in frontend development and wants to expand into full-stack engineering and AI/ML.
+
+## What research areas is Sonu considering?
+### He is exploring Computer Vision, Generative AI, Large Language Models, and other AI/ML areas. He has not selected a specific research specialization.
+
+## Does Sonu want to contribute to research?
+### Yes. His long-term ambition includes contributing to research, engineering, and innovation.
+
+## How can someone contact Sonu?
+### Sonu can be contacted by email at sonumagar787@gmail.com or through his portfolio and LinkedIn profile.
+
+## What is Sonu's email address?
+### sonumagar787@gmail.com
+
+## What is Sonu's portfolio website?
+### https://sonutmagar.com.np
+
+## What is Sonu's LinkedIn profile?
+### https://www.linkedin.com/in/sonu-thapa-magar-b281b8275/
+
+## What is Sonu's GitHub username?
+### SonuThapaMagar
+
+## Where can someone view Sonu's WatchNext project?
+### The live demo is available at https://movie-recommendation-system-topaz.vercel.app/.
+
+## What information should the portfolio chatbot use when answering questions about Sonu?
+### It should use only information retrieved from Sonu's portfolio knowledge base and must not invent details.
+
+## Can the chatbot claim that Sonu is an AI/ML expert?
+### No. It must explain that Sonu is currently learning and developing practical AI/ML experience.
+
+## Should the chatbot distinguish professional experience from projects and training?
+### Yes. It must clearly distinguish professional employment, internship experience, training, coursework, and personal projects.
+
+## How should the chatbot explain the ASL project?
+### It should explain that YOLO performs hand detection and produces a bounding box, while a separate CNN classifier recognizes the cropped hand sign.
+
+## Should the chatbot mention the ASL cross-validation result?
+### Yes. It must disclose the five-fold cross-validation average accuracy of 28.23% and explain that the evaluation setup needs further debugging.
+
+## Can the chatbot provide an R² or RMSE score for the housing project?
+### No. The supplied report does not include final R² or RMSE metrics, so the chatbot must not invent or claim them.
+
+## What should the chatbot do if the knowledge base does not contain an answer?
+### It should say that the requested information is not currently available in the portfolio knowledge base rather than guessing.
+
+## Where should the chatbot direct visitors who want to connect with Sonu?
+### It should direct them to Sonu's email, portfolio, or LinkedIn profile.
+
+## Should the chatbot guess when information is missing?
+### No. Accuracy is more important than answering every question. The chatbot must not guess or invent an answer.
+
+## What is Sonu's professional background?
+### Sonu's professional background is primarily in frontend development, supported by a full-stack internship and independent software and AI/ML projects.
+
+## Which country is Sonu based in?
+### Sonu is based in Nepal.
+
+## What degree does BICT stand for?
+### BICT stands for Bachelor of Information and Communication Technology.
+
+## Which university is Virinchi College affiliated with for Sonu's degree?
+### Sonu's BICT degree from Virinchi College is affiliated with Asia e University, Malaysia.
+
+## When did Sonu's current role begin?
+### Sonu's Frontend Developer role at Codeed Incorporated began in August 2025.
+
+## What type of interfaces does Sonu build at work?
+### He builds responsive web application interfaces, including dashboards, forms, and reusable UI components.
+
+## How does Sonu work with API data in frontend applications?
+### He integrates REST APIs and uses TanStack Query for data fetching and caching.
+
+## What design handoff tool has Sonu worked with?
+### Sonu has worked with Figma designs and translates them into responsive frontend interfaces.
+
+## What collaboration process has Sonu experienced?
+### He has collaborated in Agile and Scrum workflows with other team members.
+
+## What did Sonu build during his internship?
+### He contributed to a web-based font exploration platform with customization features, live previews, and Google Fonts API integration.
+
+## What was the duration of Sonu's internship at UBA Solutions?
+### Sonu's Full Stack Internship at UBA Solutions ran from April 2025 to June 2025.
+
+## Does Sonu have experience with responsive design?
+### Yes. Responsive web design is one of his listed software development concepts, and he builds responsive interfaces.
+
+## Does Sonu use component-based architecture?
+### Yes. Component-based architecture is among the software development concepts he uses in frontend projects.
+
+## Which frontend library is central to Sonu's work?
+### React is central to Sonu's frontend development work.
+
+## Which framework has Sonu used for server-rendered or routed React applications?
+### Sonu lists Next.js among his frontend skills and has used it in the MedFind project.
+
+## Does Sonu work with modern JavaScript?
+### Yes. His listed JavaScript skills include JavaScript ES6+ alongside React and TypeScript.
+
+## What UI component library is included in Sonu's skills?
+### Shadcn UI is included in Sonu's frontend technology skills.
+
+## Which tools has Sonu used for global or application state?
+### Sonu has used Redux Toolkit and Zustand for state management.
+
+## What is TanStack Query used for in Sonu's work?
+### TanStack Query is used for data fetching and caching.
+
+## What API format does Sonu list among his backend skills?
+### REST APIs and JSON are included among Sonu's backend and API technologies.
+
+## Has Sonu used Docker?
+### Docker is included in Sonu's listed developer tools.
+
+## Which project management tool does Sonu list?
+### Jira is included in Sonu's developer tools.
+
+## Which code editor does Sonu use?
+### Visual Studio Code is included in Sonu's developer tools.
+
+## Does Sonu use Git and GitHub?
+### Yes. Git and GitHub are included in his developer tools.
+
+## What Python data libraries has Sonu explored?
+### His AI/ML toolkit includes NumPy and Pandas, along with Matplotlib and Seaborn for visualization.
+
+## Which machine learning library has Sonu used?
+### Sonu has explored Scikit-learn for machine learning workflows.
+
+## Which deep learning framework has Sonu used?
+### Sonu has used PyTorch in coursework and project work.
+
+## Which computer vision library has Sonu explored?
+### OpenCV is included among the AI/ML tools Sonu has explored.
+
+## Which object detection framework has Sonu used?
+### Sonu has used Ultralytics YOLO for hand detection in his ASL project.
+
+## Where has Sonu run AI/ML experiments?
+### Google Colab is included among the AI/ML tools and environments Sonu has used.
+
+## Has Sonu worked with SQL?
+### Yes. SQL is included in his AI/ML and technical toolkit.
+
+## What is the purpose of WatchNext?
+### WatchNext helps users discover movies by recommending titles with content similar to movies they select.
+
+## What type of recommendation system is WatchNext?
+### WatchNext is a content-based movie recommendation system.
+
+## What does TF-IDF contribute to WatchNext?
+### TF-IDF converts movie descriptive features into numerical vectors that can be compared by the recommendation engine.
+
+## What does cosine similarity do in WatchNext?
+### Cosine similarity measures how similar two movie feature vectors are, helping rank movies by content similarity.
+
+## Which database does WatchNext use?
+### WatchNext uses PostgreSQL as its database.
+
+## Which backend framework powers WatchNext?
+### WatchNext uses FastAPI for its backend API.
+
+## Which frontend build tool does WatchNext use?
+### WatchNext uses Vite with React and TypeScript on the frontend.
+
+## Which ORM does WatchNext use?
+### WatchNext uses SQLAlchemy as its Python ORM.
+
+## Which database migration tool does WatchNext use?
+### WatchNext uses Alembic for database migrations.
+
+## Where is the WatchNext frontend demo hosted?
+### The WatchNext live demo is hosted on Vercel at https://movie-recommendation-system-topaz.vercel.app/.
+
+## What is the current known limitation of WatchNext?
+### The Explore feature is currently not working in the deployed application; the other features are reported to work.
+
+## What does the ASL hand detector identify?
+### The YOLO model identifies and localizes a hand in an image by predicting a bounding box.
+
+## Why does the ASL project use two stages?
+### The two-stage design first locates the hand with YOLO, then classifies the cropped hand image with a separate CNN.
+
+## What does ASL stand for?
+### ASL stands for American Sign Language.
+
+## Which ASL symbols are included in the classifier?
+### The classifier covers the ten digits from 0 to 9 and the 26 lowercase letters from a to z.
+
+## What is the role of image cropping in the ASL pipeline?
+### After YOLO detects the hand, the detected region is cropped and preprocessed before being passed to the sign classifier.
+
+## Which model had the best reported ASL validation accuracy?
+### ResNet18 had the best reported validation accuracy in the model comparison, at 96.82%.
+
+## Which ASL model had the shortest reported training time?
+### ResNet18 had the shortest reported training time in the comparison, at 68.26 seconds.
+
+## What is the YOLO detector's reported mAP at 50 percent IoU?
+### The YOLO hand detector achieved a reported mAP@50 of 0.972.
+
+## What does mAP@50 mean in the ASL detector results?
+### mAP@50 is a mean average precision metric evaluated at an intersection-over-union threshold of 0.50.
+
+## What does the custom CNN predict?
+### The custom CNN predicts one of the 36 ASL classes from a cropped hand image.
+
+## What is the custom CNN's dropout rate?
+### The custom CNN architecture uses a dropout rate of 0.3.
+
+## How many output classes does the ASL classification model have?
+### The ASL classifier has 36 output classes: digits 0–9 and lowercase letters a–z.
+
+## Why should the custom CNN cross-validation score be treated carefully?
+### Its five-fold average accuracy was 28.23%, much lower than its single-split validation accuracy of 89.86%, so the evaluation pipeline needs further investigation.
+
+## What should not be claimed about the housing regression project?
+### A final R² score, RMSE value, or model accuracy should not be claimed because those final evaluation metrics were not provided.
+
+## What is the target column in the housing dataset?
+### The target column is SalePrice, which represents the house sale price.
+
+## Why did the housing project use OneHotEncoder?
+### OneHotEncoder was used to convert categorical features into a numerical representation suitable for machine learning.
+
+## Why did the housing project use median imputation?
+### Median imputation was used to fill missing numerical values in the dataset.
+
+## What was the purpose of StandardScaler in the housing pipeline?
+### StandardScaler was used to scale numerical features as part of the preprocessing workflow.
+
+## What is the Library Management System built with?
+### It is a Python console application built with object-oriented programming and CSV-based data persistence.
+
+## Can the Library Management System track borrowed books?
+### Yes. It records borrowing and return activity and tracks book copies.
+
+## Does the Library Management System support different member types?
+### Yes. It includes Student and Faculty member types with different borrowing limits.
+
+## What is the student borrowing limit in the library application?
+### Students can borrow up to three books.
+
+## What is the faculty borrowing limit in the library application?
+### Faculty members can borrow up to five books.
+
+## How was the Library Management System tested?
+### It was tested with 13 test cases, and all 13 passed.
+
+## Which project demonstrates real-time chat?
+### Omnidesk demonstrates real-time messaging using React, WebSockets, REST APIs, and Tailwind CSS.
+
+## Which project focuses on recruitment workflows?
+### Veritas HR is the recruitment platform in Sonu's project portfolio.
+
+## Which project focuses on healthcare discovery?
+### MedFind is the healthcare discovery platform in Sonu's project portfolio.
